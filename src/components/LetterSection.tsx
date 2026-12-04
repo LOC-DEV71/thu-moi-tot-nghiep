@@ -21,7 +21,7 @@ export function LetterSection() {
           className="mb-10 text-center"
         >
           <p className="text-[11px] font-medium tracking-[0.28em] text-[#B6955A] uppercase">
-            06 / {graduationConfig.letter.eyebrow}
+            05 / {graduationConfig.letter.eyebrow}
           </p>
           <h2 className="mt-3 font-serif-display text-4xl font-normal text-[#171717] sm:text-5xl">
             {graduationConfig.letter.title}

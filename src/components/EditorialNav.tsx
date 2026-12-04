@@ -5,7 +5,6 @@ import { graduationConfig } from '../data/graduationConfig';
 const NAV_LINKS = [
   { href: '#invitation', label: 'Thiệp mời' },
   { href: '#about', label: 'Giới thiệu' },
-  { href: '#gallery', label: 'Thư viện' },
   { href: '#timeline', label: 'Hành trình' },
   { href: '#letter', label: 'Lá thư' },
   { href: '#graduation-day', label: 'Buổi lễ' },

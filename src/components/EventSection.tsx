@@ -20,7 +20,7 @@ export function EventSection() {
         >
           <div>
             <p className="text-[11px] font-medium tracking-[0.28em] text-[#C9A96E] uppercase">
-              07 / Ngày Lễ Tốt Nghiệp
+              06 / Ngày Lễ Tốt Nghiệp
             </p>
             <h2 className="mt-3 font-serif-display text-4xl font-normal text-[#171717] sm:text-5xl">
               Thông Tin Buổi Lễ & Địa Điểm

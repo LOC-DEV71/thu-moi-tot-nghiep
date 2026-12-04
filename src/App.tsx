@@ -5,7 +5,6 @@ import { CustomCursor } from './components/CustomCursor';
 import { EditorialNav } from './components/EditorialNav';
 import { EventSection } from './components/EventSection';
 import { FinalSection } from './components/FinalSection';
-import { GallerySection } from './components/GallerySection';
 import { IntroSection } from './components/IntroSection';
 import { InvitationSection } from './components/InvitationSection';
 import { LetterSection } from './components/LetterSection';
@@ -82,7 +81,6 @@ function GraduationExperience() {
           >
             <InvitationSection />
             <ProfileSection />
-            <GallerySection />
             <TimelineSection />
             <LetterSection />
             <EventSection />

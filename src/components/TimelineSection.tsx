@@ -17,7 +17,7 @@ export function TimelineSection() {
           className="mb-12 text-center sm:mb-16"
         >
           <p className="text-[11px] font-medium tracking-[0.28em] text-[#C9A96E] uppercase">
-            05 / Hành Trình Của Chúng Ta
+            04 / Hành Trình Của Chúng Ta
           </p>
           <h2 className="mt-3 font-serif-display text-4xl font-normal text-[#171717] sm:text-5xl">
             Bốn Mùa Thanh Xuân
