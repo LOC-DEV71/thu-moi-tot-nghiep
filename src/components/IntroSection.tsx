@@ -162,7 +162,7 @@ export function IntroSection({ hasOpened, onOpenInvitation }: IntroSectionProps)
       </motion.div>
 
       <div className="pointer-events-none absolute right-6 bottom-6 left-6 z-10 flex items-center justify-between text-[10px] tracking-[0.24em] text-[#A7A29A]/80 uppercase sm:right-12 sm:left-12">
-        <span>01 / 09 — MỞ ĐẦU</span>
+        <span>01 / 08 — MỞ ĐẦU</span>
         <span className="hidden sm:inline">{graduationConfig.concept.subtitle}</span>
       </div>
     </section>

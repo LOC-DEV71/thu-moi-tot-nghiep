@@ -10,7 +10,7 @@ export function LetterSection() {
     <section
       id="letter"
       aria-label="Lá thư tri ân"
-      className="relative border-b border-[#C9A96E]/25 bg-[#EFE9DA] py-24 text-[#171717] sm:py-32"
+      className="relative border-b border-[#C9A96E]/25 bg-[#EFE9DA] py-16 text-[#171717] sm:py-22"
     >
       <div className="mx-auto max-w-4xl px-6 sm:px-10">
         <motion.div
@@ -18,10 +18,10 @@ export function LetterSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-12 text-center"
+          className="mb-10 text-center"
         >
           <p className="text-[11px] font-medium tracking-[0.28em] text-[#B6955A] uppercase">
-            07 / {graduationConfig.letter.eyebrow}
+            06 / {graduationConfig.letter.eyebrow}
           </p>
           <h2 className="mt-3 font-serif-display text-4xl font-normal text-[#171717] sm:text-5xl">
             {graduationConfig.letter.title}

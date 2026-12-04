@@ -11,7 +11,6 @@ import { InvitationSection } from './components/InvitationSection';
 import { LetterSection } from './components/LetterSection';
 import { MusicPlayer } from './components/MusicPlayer';
 import { ProfileSection } from './components/ProfileSection';
-import { RecapSection } from './components/RecapSection';
 import { TimelineSection } from './components/TimelineSection';
 import { graduationConfig } from './data/graduationConfig';
 
@@ -25,7 +24,6 @@ function GraduationExperience() {
   });
   const [transitionActive, setTransitionActive] = useState(false);
 
-  // Scroll to deep hash on initial mount when opened via anchor
   useEffect(() => {
     if (hasOpened && window.location.hash && window.location.hash !== '#beginning') {
       const target = document.getElementById(window.location.hash.slice(1));
@@ -53,7 +51,6 @@ function GraduationExperience() {
       <CustomCursor />
       <EditorialNav visible={hasOpened} />
 
-      {/* Cinematic Chapter Transition Curtain */}
       <AnimatePresence>
         {transitionActive && (
           <motion.div
@@ -87,7 +84,6 @@ function GraduationExperience() {
             <ProfileSection />
             <GallerySection />
             <TimelineSection />
-            <RecapSection />
             <LetterSection />
             <EventSection />
             <FinalSection />

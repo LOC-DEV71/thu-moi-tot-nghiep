@@ -7,7 +7,6 @@ const NAV_LINKS = [
   { href: '#about', label: 'Giới thiệu' },
   { href: '#gallery', label: 'Thư viện' },
   { href: '#timeline', label: 'Hành trình' },
-  { href: '#recap', label: 'Hồi ức' },
   { href: '#letter', label: 'Lá thư' },
   { href: '#graduation-day', label: 'Buổi lễ' },
 ];
@@ -59,10 +58,10 @@ export function EditorialNav({ visible }: { visible: boolean }) {
             </ul>
 
             <a
-              href="#rsvp-card"
+              href="#graduation-day"
               className="border border-[#171717] px-4 py-1.5 text-[10px] font-medium tracking-[0.2em] text-[#171717] uppercase transition-colors hover:bg-[#171717] hover:text-[#F7F3EA]"
             >
-              Xác nhận
+              Địa điểm
             </a>
           </nav>
         </motion.header>

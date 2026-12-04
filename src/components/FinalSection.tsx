@@ -24,7 +24,7 @@ export function FinalSection() {
     <footer
       id="final-moment"
       aria-label="Khoảnh khắc cuối"
-      className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-[#171717] text-[#F7F3EA]"
+      className="relative flex min-h-[76svh] flex-col justify-between overflow-hidden bg-[#171717] text-[#F7F3EA]"
     >
       <img
         src={graduationConfig.graduate.finaleImage}
@@ -72,7 +72,7 @@ export function FinalSection() {
       )}
 
       <div className="relative z-10 mx-auto flex w-full max-w-6xl items-center justify-between px-6 pt-10 text-[10px] tracking-[0.26em] text-[#A7A29A] uppercase sm:px-10">
-        <span>09 / 09 — KHOẢNH KHẮC CUỐI</span>
+        <span>08 / 08 — KHOẢNH KHẮC CUỐI</span>
         <span>{graduationConfig.finalMoment.eyebrow}</span>
       </div>
 

@@ -6,10 +6,10 @@ export function ProfileSection() {
     <section
       id="about"
       aria-label="Đôi nét về bản thân"
-      className="relative border-b border-[#C9A96E]/25 bg-[#FFFFFF] py-20 text-[#171717] sm:py-28 lg:py-32"
+      className="relative border-b border-[#C9A96E]/25 bg-[#FFFFFF] py-14 text-[#171717] sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-10">
-        <div className="mb-12 flex flex-wrap items-center justify-between gap-4 border-b border-[#171717]/12 pb-5 sm:mb-16">
+        <div className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-[#171717]/12 pb-4 sm:mb-12">
           <span className="text-[11px] font-medium tracking-[0.28em] text-[#C9A96E] uppercase">
             03 / {graduationConfig.graduate.aboutEyebrow}
           </span>

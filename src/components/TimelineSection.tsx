@@ -6,7 +6,7 @@ export function TimelineSection() {
     <section
       id="timeline"
       aria-label="Hành trình của chúng ta"
-      className="relative border-b border-[#C9A96E]/25 bg-[#FFFFFF] py-20 text-[#171717] sm:py-28 lg:py-32"
+      className="relative border-b border-[#C9A96E]/25 bg-[#FFFFFF] py-14 text-[#171717] sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-10">
         <motion.div
@@ -14,7 +14,7 @@ export function TimelineSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-16 text-center sm:mb-24"
+          className="mb-12 text-center sm:mb-16"
         >
           <p className="text-[11px] font-medium tracking-[0.28em] text-[#C9A96E] uppercase">
             05 / Hành Trình Của Chúng Ta
@@ -34,7 +34,7 @@ export function TimelineSection() {
             className="absolute top-0 bottom-0 left-3 w-px bg-[#C9A96E]/35 lg:left-1/2 lg:-translate-x-1/2"
           />
 
-          <div className="space-y-16 sm:space-y-24">
+          <div className="space-y-12 sm:space-y-16">
             {timelineData.map((item, idx) => {
               const isEven = idx % 2 === 0;
               return (

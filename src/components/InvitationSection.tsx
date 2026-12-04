@@ -81,7 +81,7 @@ export function InvitationSection() {
     <section
       id="invitation"
       aria-label="Thiệp mời lễ tốt nghiệp"
-      className="relative border-b border-[#C9A96E]/25 bg-[#F7F3EA] py-20 text-[#171717] sm:py-28 lg:py-32"
+      className="relative border-b border-[#C9A96E]/25 bg-[#F7F3EA] py-14 text-[#171717] sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-10">
         <motion.div
@@ -89,7 +89,7 @@ export function InvitationSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-12 flex flex-wrap items-center justify-between gap-4 border-b border-[#171717]/12 pb-5 sm:mb-16"
+          className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-[#171717]/12 pb-4 sm:mb-12"
         >
           <span className="text-[11px] font-medium tracking-[0.28em] text-[#C9A96E] uppercase">
             02 / Thiệp Mời Lễ Tốt Nghiệp

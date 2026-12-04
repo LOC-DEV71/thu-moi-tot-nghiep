@@ -18,7 +18,7 @@ export function GallerySection() {
     <section
       id="gallery"
       aria-label="Thư viện kỷ niệm"
-      className="relative border-b border-[#C9A96E]/25 bg-[#F7F3EA] py-20 text-[#171717] sm:py-28 lg:py-32"
+      className="relative border-b border-[#C9A96E]/25 bg-[#F7F3EA] py-14 text-[#171717] sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-10">
         <motion.div
@@ -26,7 +26,7 @@ export function GallerySection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-14 flex flex-col justify-between gap-6 border-b border-[#171717]/12 pb-8 md:flex-row md:items-end"
+          className="mb-10 flex flex-col justify-between gap-6 border-b border-[#171717]/12 pb-6 md:flex-row md:items-end"
         >
           <div>
             <p className="text-[11px] font-medium tracking-[0.28em] text-[#C9A96E] uppercase">
