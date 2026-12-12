@@ -47,7 +47,7 @@ export const timelineData: TimelineMilestone[] = [
     id: 'milestone-2026',
     year: '2026',
     title: 'Chương Cuối Trọn Vẹn',
-    subtitle: '15:00 · Ngày 27 Tháng 12 Năm 2026',
+    subtitle: '10:00 · Ngày 27 Tháng 12 Năm 2026',
     description:
       'Sẵn sàng đón chào cột mốc ngày 27/12/2026 tại Cơ sở 1, Đường Võ Oanh—trọn vẹn niềm biết ơn cho hành trình Khóa 2023–2027 và háo hức chào đón mọi người đến chung vui.',
     image: '/assets/images/graduation-01.jpg',
